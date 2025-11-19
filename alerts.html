@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Alerts – Island Navigator</title>
+</head>
+
+<body style="margin:0; font-family:Arial, Helvetica, sans-serif; background:#f0f8ff;">
+
+<!-- HEADER -->
+<header style="
+  width:100%;
+  padding:18px 35px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:linear-gradient(90deg, #001f4d, #003f7f);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 3px 10px rgba(0,0,0,0.35);
+">
+  
+  <!-- LOGO -->
+  <div style="font-size:32px; font-weight:900; letter-spacing:1px;">
+    Island<span style="color:#00eaff;">Navigator</span>
+  </div>
+
+  <!-- NAV MENU -->
+  <nav style="display:flex; gap:22px;">
+    <a href="index.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Home</a>
+
+    <a href="ferry timetable.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Timetable</a>
+
+    <a href="alerts.html" style="color:#00eaff; text-decoration:none; font-size:16px; font-weight:700;">Alerts</a>
+
+    <a href="helper.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Helpers D.</a>
+
+    <a href="attractions.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Attractions</a>
+
+    <a href="Map & Navigation.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Maps</a>
+
+    <a href="contacts.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Contacts</a>
+
+    <a href="Settings.html" style="color:#cfefff; text-decoration:none; font-size:16px; transition:0.3s;"
+      onmouseover="this.style.color='#00eaff'"
+      onmouseout="this.style.color='#cfefff'">Settings</a>
+  </nav>
+</header>
+
+
+
+<!-- HERO SECTION -->
+<section style="
+  padding:80px 20px;
+  text-align:center;
+  background:linear-gradient(#e4f5ff,#d1ecff);
+  border-bottom:4px solid #00bfff;
+">
+  <h1 style="font-size:40px; color:#003a66; margin:0; font-weight:900;">
+    Live Alerts & Travel Reminders
+  </h1>
+  <p style="font-size:19px; color:#004d80; margin-top:12px;">
+    Stay notified on ferry movements, last-boat times, and real-time weather delays.
+  </p>
+</section>
+
+
+
+<!-- ALERTS LIST -->
+<section style="max-width:900px; margin:auto; padding:40px 20px;">
+  <h2 style="font-size:30px; color:#003a66; margin-bottom:25px; text-align:center;">
+    Today's Ferry Alerts
+  </h2>
+
+  <!-- ALERT CARD TEMPLATE -->
+  <div style="
+    background:white;
+    padding:22px;
+    margin-bottom:25px;
+    border-left:7px solid #00bfff;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    position:relative;
+    transition:0.3s;
+  " onmouseover="this.style.transform='scale(1.02)'"
+     onmouseout="this.style.transform='scale(1)'">
+    <h3 style="margin:0; color:#003a66; font-size:22px;">⛴ Ferry arriving in 30 minutes</h3>
+    <p style="margin:8px 0; color:#003a66; font-size:16px;">
+      Mbita → Mfangano ferry expected at <strong>11:30 AM</strong>.
+    </p>
+
+    <span style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#00bfff;
+      color:white;
+      padding:6px 14px;
+      border-radius:20px;
+      font-size:13px;
+      font-weight:700;
+    ">Incoming</span>
+  </div>
+
+
+  <!-- LAST TRIP -->
+  <div style="
+    background:white;
+    padding:22px;
+    margin-bottom:25px;
+    border-left:7px solid #ff9800;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    position:relative;
+    transition:0.3s;
+  " onmouseover="this.style.transform='scale(1.02)'"
+     onmouseout="this.style.transform='scale(1)'">
+    <h3 style="margin:0; color:#003a66; font-size:22px;">⚠ Last boat leaving today</h3>
+    <p style="margin:8px 0; color:#003a66; font-size:16px;">
+      Final Mfangano → Mbita boat departs at <strong>4:00 PM</strong>.
+    </p>
+
+    <span style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff9800;
+      color:white;
+      padding:6px 14px;
+      border-radius:20px;
+      font-size:13px;
+      font-weight:700;
+    ">Last Trip</span>
+  </div>
+
+
+  <!-- DELAY ALERT -->
+  <div style="
+    background:white;
+    padding:22px;
+    margin-bottom:25px;
+    border-left:7px solid #d9534f;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    position:relative;
+    transition:0.3s;
+  " onmouseover="this.style.transform='scale(1.02)'"
+     onmouseout="this.style.transform='scale(1)'">
+    <h3 style="margin:0; color:#003a66; font-size:22px;">🌊 Waterbus Delay</h3>
+    <p style="margin:8px 0; color:#003a66; font-size:16px;">
+      Uvira waterbus delayed by <strong>20 minutes</strong> due to rough weather.
+    </p>
+
+    <span style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#d9534f;
+      color:white;
+      padding:6px 14px;
+      border-radius:20px;
+      font-size:13px;
+      font-weight:700;
+    ">Delayed</span>
+  </div>
+
+</section>
+
+
+
+<!-- REMINDER FORM -->
+<section style="max-width:900px; margin:auto; padding:40px 20px;">
+  <h2 style="font-size:30px; color:#003a66; margin-bottom:20px; text-align:center;">
+    Set Custom Reminders
+  </h2>
+
+  <form style="
+      background:white;
+      padding:30px;
+      border-radius:12px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    ">
+    
+    <label style="font-weight:700; font-size:16px;">Your Phone Number:</label>
+    <input type="text" placeholder="+2547..." required
+      style="width:100%; padding:14px; border-radius:8px; border:1px solid #ccc; margin-bottom:22px;">
+
+    <label style="font-weight:700; font-size:16px;">Select Route:</label>
+    <select required
+      style="width:100%; padding:14px; border-radius:8px; border:1px solid #ccc; margin-bottom:22px;">
+      <option>Mbita → Mfangano</option>
+      <option>Mfangano → Mbita</option>
+      <option>Mfangano → Sena → Remba → Ringiti</option>
+      <option>Uvira Waterbus</option>
+    </select>
+
+    <label style="font-weight:700; font-size:16px;">Reminder Type:</label>
+    <select required
+      style="width:100%; padding:14px; border-radius:8px; border:1px solid #ccc; margin-bottom:22px;">
+      <option>Ferry arriving in 30 mins</option>
+      <option>Notify me before last boat</option>
+      <option>Weather delay alerts</option>
+    </select>
+
+    <button style="
+        width:100%;
+        padding:15px;
+        background:#006bb3;
+        color:white;
+        border:none;
+        border-radius:10px;
+        font-size:20px;
+        font-weight:700;
+        cursor:pointer;
+        transition:0.3s;
+      " onmouseover="this.style.background='#005f99'"
+        onmouseout="this.style.background='#006bb3'">
+      Set Reminder
+    </button>
+
+  </form>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer style="
+  text-align:center;
+  padding:22px;
+  background:#002a55;
+  color:#d4ecff;
+  margin-top:50px;
+  font-size:14px;
+">
+  © 2025 Island Navigator Project – Mfangano Community Tech Lab
+</footer>
+
+</body>
+</html>

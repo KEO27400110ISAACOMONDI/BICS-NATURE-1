@@ -1,0 +1,217 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9fb;
+  color: #222;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #003b65;
+  color: white;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #00b4d8;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #00b4d8;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')
+    center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+}
+
+.btn {
+  margin-top: 15px;
+  display: inline-block;
+  padding: 12px 25px;
+  background: #00b4d8;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #0090b1;
+}
+
+/* Sections */
+.section {
+  padding: 60px 19px;
+  text-align: center;
+}
+
+.features .feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Screens list */
+.screens ul {
+  list-style: none;
+  padding: 0;
+}
+
+.screens li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Team */
+.team-list p {
+  font-size: 1.4rem;
+  margin: 3px 0;
+}
+
+/* Footer */
+.footer {
+  background: #003b65;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+/* ========================================== */
+/* RESPONSIVE DESIGN — NO STYLE CHANGES       */
+/* ========================================== */
+
+/* Tablets (max-width: 900px) */
+@media (max-width: 900px) {
+  .header {
+    padding: 15px 20px;
+    flex-wrap: wrap;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+}
+
+/* Phones (max-width: 600px) */
+@media (max-width: 600px) {
+
+  /* Header stacks vertically */
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 15px 15px;
+  }
+
+  /* Navigation becomes vertical */
+  .main-nav ul {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav a {
+    margin-left: 0;
+    display: block;
+    padding: 6px 0;
+  }
+
+  /* Hero shrinks proportionally */
+  .hero {
+    height: 55vh;
+    padding: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+
+  /* Section spacing adjusts */
+  .section {
+    padding: 40px 15px;
+  }
+
+  /* Feature grid becomes 1 column */
+  .features .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Text elements scale correctly */
+  .screens li,
+  .team-list p {
+    font-size: 1.15rem;
+  }
+}
+
+/* Extra Small Phones (max-width: 400px) */
+@media (max-width: 400px) {
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .btn {
+    font-size: 0.95rem;
+    padding: 9px 18px;
+  }
+
+  .section {
+    padding: 30px 10px;
+  }
+}

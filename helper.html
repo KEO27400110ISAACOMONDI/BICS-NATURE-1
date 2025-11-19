@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transport Helpers Directory</title>
+<link rel="stylesheet" href="helper.css">
+</head>
+<body>
+
+
+<header class="header">
+  <div class="logo">Island<span>Navigator</span></div>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="timetable.html">Timetable</a></li>
+      <li><a href="alerts.html">Alerts</a></li>
+      <li><a href="transhelp.html">Helpers D.</a></li>
+      <li><a href="attractions.html">Attractions</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="contact.html" class="active">Contacts</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- CARTOON LOADER -->
+<div id="loader">
+    <div class="scene">
+        <svg width="200" height="200" viewBox="0 0 200 200">
+            <!-- Sun -->
+            <circle cx="160" cy="40" r="25" fill="#FFD93D">
+                <animate attributeName="cy" from="35" to="45" dur="2s" repeatCount="indefinite" direction="alternate"/>
+            </circle>
+
+            <!-- Water -->
+            <rect x="0" y="130" width="200" height="70" fill="#6EC6FF"/>
+            <rect x="0" y="130" width="200" height="10" fill="#ffffff66">
+                <animate attributeName="x" from="-50" to="50" dur="3s" repeatCount="indefinite"/>
+            </rect>
+
+            <!-- Hill -->
+            <ellipse cx="90" cy="130" rx="70" ry="30" fill="#5BB318"/>
+
+            <!-- Little Toon Person -->
+            <circle cx="90" cy="110" r="12" fill="#FFCC99" /> 
+            <rect x="80" y="118" width="20" height="25" rx="6" fill="#5A5AFA"/>
+        </svg>
+
+        <p class="loader-text">Loading Mfangano Island...</p>
+    </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="appContent" class="hidden fade-in">
+    <div class="app-container">
+        <header>
+            <h1>Transport Helpers</h1>
+        </header>
+
+        <!-- Search -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search by name or village...">
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="boda">Boda Boda</button>
+            <button class="filter-btn" data-filter="boat">Boat Riders</button>
+            <button class="filter-btn" data-filter="vehicle">Vehicles</button>
+        </div>
+
+        <!-- Cards -->
+        <div id="cardsContainer" class="cards-container"></div>
+    </div>
+</div>
+
+<script src="helper.js"></script>
+</body>
+</html>
